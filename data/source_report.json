@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:34:03.072326+00:00",
+  "updated_at": "2026-12-07T13:46:22.935665+00:00",
   "region": "Worldwide",
   "sources": {
     "NodesRadar": {
@@ -10,8 +10,8 @@
     },
     "Au1rxx": {
       "status": "success",
-      "received": 1784,
-      "unique": 1784,
+      "received": 1774,
+      "unique": 1774,
       "upstream_tested": true
     },
     "Zhuhai": {
@@ -21,7 +21,7 @@
       "upstream_tested": false
     }
   },
-  "tested_feed_unique": 2276,
+  "tested_feed_unique": 2266,
   "candidate_unique": 11,
   "independent_testing": false
 }
