@@ -1,0 +1,27 @@
+{
+  "updated_at": "2026-12-07T02:34:03.072326+00:00",
+  "region": "Worldwide",
+  "sources": {
+    "NodesRadar": {
+      "status": "success",
+      "received": 492,
+      "unique": 492,
+      "upstream_tested": true
+    },
+    "Au1rxx": {
+      "status": "success",
+      "received": 1784,
+      "unique": 1784,
+      "upstream_tested": true
+    },
+    "Zhuhai": {
+      "status": "success",
+      "received": 11,
+      "unique": 11,
+      "upstream_tested": false
+    }
+  },
+  "tested_feed_unique": 2276,
+  "candidate_unique": 11,
+  "independent_testing": false
+}
