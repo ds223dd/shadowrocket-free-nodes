@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-14T01:59:57.465067+00:00",
+  "updated_at": "2026-12-14T17:39:32.758098+00:00",
   "region": "Worldwide",
   "sources": {
     "NodesRadar": {
       "status": "success",
-      "received": 500,
-      "unique": 500,
+      "received": 498,
+      "unique": 498,
       "upstream_tested": true
     },
     "Au1rxx": {
       "status": "success",
-      "received": 1680,
-      "unique": 1680,
+      "received": 1703,
+      "unique": 1703,
       "upstream_tested": true
     },
     "Zhuhai": {
       "status": "success",
-      "received": 9,
-      "unique": 9,
+      "received": 6,
+      "unique": 6,
       "upstream_tested": false
     }
   },
-  "tested_feed_unique": 2180,
-  "candidate_unique": 9,
+  "tested_feed_unique": 2201,
+  "candidate_unique": 6,
   "independent_testing": false
 }
